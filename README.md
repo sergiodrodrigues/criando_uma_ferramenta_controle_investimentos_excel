@@ -19,7 +19,7 @@ Apoio: tabela com perfis, tipos de fundo e percentuais de alocação.
 
 # Como usar
 
-Abrir [`panilha_investimentos.xlsx`](panilha_investimentos.xlsx)
+Abrir [`planilha_investimentos.xlsx`](planilha_investimentos.xlsx)
 
 Informe o salário, o aporte mensal, o prazo e a taxa de rendimento.
 Escolha o perfil de investidor na lista suspensa.
